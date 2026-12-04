@@ -90,6 +90,123 @@
       font-size: 0.9rem;
       color: #B8F500;
     }
+
+    .otp-method-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+      padding: 0.25rem;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .otp-method-tab {
+      flex: 1;
+      padding: 0.65rem 0.75rem;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted, #6b7280);
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .otp-method-tab.active {
+      background: #B8F500;
+      color: #1a1a1a;
+    }
+
+    .otp-step-otp {
+      display: none;
+    }
+
+    .otp-step-otp.visible {
+      display: block;
+    }
+
+    .otp-step-contact.hidden {
+      display: none;
+    }
+
+    .otp-hint {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted, #6b7280);
+      margin-bottom: 1.5rem;
+      line-height: 1.45;
+    }
+
+    .otp-sent-to {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text, #1f2937);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .otp-sent-to span {
+      color: #7a27a9;
+      word-break: break-all;
+    }
+
+    .otp-input-row {
+      display: flex;
+      justify-content: center;
+      gap: 0.5rem;
+      margin: 1rem 0;
+    }
+
+    .otp-digit {
+      width: 2.75rem;
+      height: 3rem;
+      text-align: center;
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-family: 'JetBrains Mono', monospace;
+      border: 2px solid rgba(122, 39, 169, 0.25);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .otp-digit:focus {
+      outline: none;
+      border-color: #7a27a9;
+    }
+
+    .otp-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+
+    .otp-secondary-btn {
+      background: transparent;
+      border: none;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #7a27a9;
+      cursor: pointer;
+      padding: 0.35rem;
+    }
+
+    .otp-secondary-btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .otp-ui-notice {
+      font-size: 0.72rem;
+      text-align: center;
+      color: var(--text-muted);
+      margin-top: 0.75rem;
+      line-height: 1.4;
+    }
   </style>
 </head>
 
@@ -210,26 +327,111 @@
   </header>
 
   <main class="my-tickets-container">
-    <h2 class="section-title" style="font-size: 2.5rem; text-align: center; margin-bottom: 0.5rem; ;">Find
+    <h2 class="section-title" style="font-size: 2.5rem; text-align: center; margin-bottom: 0.5rem;">Find
       My Tickets 🐱</h2>
-    <p style="text-align: center; ; margin-bottom: 2rem;">Enter the phone number used during
-      booking</p>
+    <p class="otp-hint" id="page-hint">Verify with a one-time code sent to your <strong>email</strong> or <strong>phone</strong> from
+      booking.</p>
 
-    <div class="field-group">
-      <label class="field-label" for="phone-search">Phone Number</label>
-      <div class="field-wrap phone-wrap">
-        <span class="phone-prefix">+91</span>
-        <input type="tel" id="phone-search" class="field-input phone-input" placeholder="98765 43210" maxlength="10"
-          autocomplete="tel" />
-        <div class="field-border"></div>
+    <div id="step-direct" class="otp-step-contact hidden">
+      <div class="otp-method-tabs" role="tablist" aria-label="Lookup method" id="direct-method-tabs">
+        <button type="button" class="otp-method-tab active" id="direct-method-email" data-method="email" role="tab"
+          aria-selected="true">📧 Email</button>
+        <button type="button" class="otp-method-tab" id="direct-method-phone" data-method="phone" role="tab"
+          aria-selected="false">📱 Phone</button>
       </div>
-      <span class="field-error" id="search-err"></span>
+
+      <div class="field-group" id="direct-email-field-group">
+        <label class="field-label" for="direct-email-search">Email address</label>
+        <div class="field-wrap">
+          <input type="email" id="direct-email-search" class="field-input" placeholder="you@example.com" autocomplete="email"
+            inputmode="email" />
+          <div class="field-border"></div>
+        </div>
+      </div>
+
+      <div class="field-group hidden" id="direct-phone-field-group">
+        <label class="field-label" for="direct-phone-search">Phone number</label>
+        <div class="field-wrap phone-wrap">
+          <span class="phone-prefix">+91</span>
+          <input type="tel" id="direct-phone-search" class="field-input phone-input" placeholder="98765 43210" maxlength="10"
+            autocomplete="tel" inputmode="numeric" />
+          <div class="field-border"></div>
+        </div>
+      </div>
+
+      <span class="field-error" id="direct-search-err"></span>
+
+      <button type="button" id="find-tickets-btn" class="cta-btn"
+        style="width: 100%; margin-top: 1rem; display: flex; justify-content: center;">
+        Find my tickets
+      </button>
     </div>
 
-    <button id="search-btn" class="cta-btn"
-      style="width: 100%; margin-top: 1rem; display: flex; justify-content: center;">
-      Search Tickets
-    </button>
+    <div id="step-contact" class="otp-step-contact hidden">
+      <div class="otp-method-tabs" role="tablist" aria-label="OTP delivery method">
+        <button type="button" class="otp-method-tab active" id="method-email" data-method="email" role="tab"
+          aria-selected="true">📧 Email</button>
+        <button type="button" class="otp-method-tab" id="method-phone" data-method="phone" role="tab"
+          aria-selected="false">📱 Phone</button>
+      </div>
+
+      <div class="field-group" id="email-field-group">
+        <label class="field-label" for="email-search">Email address</label>
+        <div class="field-wrap">
+          <input type="email" id="email-search" class="field-input" placeholder="you@example.com" autocomplete="email"
+            inputmode="email" />
+          <div class="field-border"></div>
+        </div>
+      </div>
+
+      <div class="field-group hidden" id="phone-field-group">
+        <label class="field-label" for="phone-search">Phone number</label>
+        <div class="field-wrap phone-wrap">
+          <span class="phone-prefix">+91</span>
+          <input type="tel" id="phone-search" class="field-input phone-input" placeholder="98765 43210" maxlength="10"
+            autocomplete="tel" inputmode="numeric" />
+          <div class="field-border"></div>
+        </div>
+      </div>
+
+      <span class="field-error" id="search-err"></span>
+
+      <button type="button" id="send-otp-btn" class="cta-btn"
+        style="width: 100%; margin-top: 1rem; display: flex; justify-content: center;">
+        Send OTP
+      </button>
+    </div>
+
+    <div id="step-otp" class="otp-step-otp" aria-live="polite">
+      <p class="otp-sent-to">Code sent to <span id="otp-destination-label">—</span></p>
+
+      <label class="field-label" style="text-align: center; display: block;">Enter 6-digit code</label>
+      <div class="otp-input-row" id="otp-input-row">
+        <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" autocomplete="one-time-code"
+          aria-label="Digit 1" data-otp-idx="0" />
+        <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digit 2"
+          data-otp-idx="1" />
+        <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digit 3"
+          data-otp-idx="2" />
+        <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digit 4"
+          data-otp-idx="3" />
+        <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digit 5"
+          data-otp-idx="4" />
+        <input type="text" class="otp-digit" maxlength="1" inputmode="numeric" pattern="[0-9]" aria-label="Digit 6"
+          data-otp-idx="5" />
+      </div>
+      <span class="field-error" id="otp-err" style="text-align: center; display: block;"></span>
+
+      <div class="otp-actions">
+        <button type="button" id="verify-otp-btn" class="cta-btn" style="width: 100%; display: flex; justify-content: center;">
+          Verify &amp; show tickets
+        </button>
+        <button type="button" id="resend-otp-btn" class="otp-secondary-btn" disabled>Resend code (60s)</button>
+        <button type="button" id="change-contact-btn" class="otp-secondary-btn">← Use a different email or phone</button>
+      </div>
+
+      <p class="otp-ui-notice hidden" id="otp-ui-notice"></p>
+    </div>
 
     <div id="results" class="ticket-list"></div>
   </main>
