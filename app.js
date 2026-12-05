@@ -953,23 +953,23 @@ const EVENT_TERMS = [
   {
     title: "Participating in activities",
     summary:
-      "Follow activity coordinators, respect queues and timings, and never force an animal to take part.",
+      "Follow activity coordinators, respect queues and timings, and never force a pet to take part.",
     detail:
-      "While participating in activities, workshops, games, and competitions, follow the instructions of the respective activity coordinators. Kindly respect queues, activity timings, and designated areas, and do not overcrowd activity spaces. Activities may have age limits, capacity caps, safety rules, or sign-up steps. Participation should always be voluntary for animals. Their well-being takes priority over photographs, games, or entertainment. Please do not force your animals to participate in any activity, game, walk, or interaction. The organisers may pause or refuse participation if rules are not followed.",
+      "While participating in activities, workshops, games, and competitions, follow the instructions of the respective activity coordinators. Kindly respect queues, activity timings, and designated areas, and do not overcrowd activity spaces. Activities may have age limits, capacity caps, safety rules, or sign-up steps. Participation should always be voluntary for pets. Their well-being takes priority over photographs, games, or entertainment. Please do not force your pet to participate in any activity, game, walk, or interaction. The organisers may pause or refuse participation if rules are not followed.",
   },
   {
-    title: "Bringing your animal",
+    title: "Bringing your pet",
     summary:
-      "Every animal must stay with a responsible handler, on a secure leash or in a carrier, and be healthy enough for a crowded event.",
+      "PAWSE is proudly pet-friendly. Your pet is your responsibility, and thoughtful paw parenting keeps the day enjoyable for everyone.",
     detail:
-      "All animals must be accompanied by a responsible human handler at all times and must never be left unattended. Dogs must be on a secure leash or harness. Retractable leashes should be avoided in crowded areas. Other animals must be brought in appropriate, secure carriers wherever necessary. Please ensure your animals are healthy, appropriately vaccinated, and comfortable being around people and other animals before bringing them. Carry valid vaccination records and any other documents required for entry; the organising team may request these for verification. Animals showing signs of contagious illness, infection, or significant discomfort should not be brought to the event. Carry water, a bowl, poop bags, treats if required, and any medication your animal may need. Please clean up after your animals and dispose of waste in the designated bins. Ensure your animals have proper identification, preferably with a contact number. Be mindful of hydration, feeding, and toilet breaks. Keep animals away from food preparation areas, hot equipment, and any potentially unsafe spaces. Watch for stress, fear, fatigue, or discomfort. If your animal seems overwhelmed, move to a quieter area and let them rest. If your animal is uncomfortable in crowded or noisy environments, please consider whether attending is suitable for them. Do not allow your animal to approach other animals or people without checking first. Pet parents are responsible for ensuring their animals do not pose a risk to other animals or visitors. If an animal displays distress or aggression, the organising team may request that they leave the premises.",
+      "PAWSE is proudly pet-friendly. Your pet is your responsibility: please supervise them at all times and take gentle steps to prevent jumping, nipping, knocking over displays, or damaging anyone's belongings. Look after their comfort, hydration, and bathroom needs throughout the day. If your pet seems excited, anxious, or overwhelmed, please guide them to a quieter spot. Thoughtful pet parenting keeps the festival enjoyable for people, pets, and stall teams alike.",
   },
   {
-    title: "Interacting with animals",
+    title: "Interacting with pets",
     summary:
-      "Do not approach, touch, feed, chase, or crowd any animal without the animal parent's consent.",
+      "Do not approach, touch, feed, chase, or crowd any pet without the pet parent's consent.",
     detail:
-      "Children must remain under adult supervision throughout the event. Please do not approach, touch, feed, or interact with any animal without the consent of their animal parent. Even with permission, respect the animal's body language and never force an interaction. Do not chase, crowd, surround, pick up, or disturb animals. Allow them their personal space. Please do not feed animals any food from the stalls or your own belongings. Their dietary needs may be different. Please avoid shouting, screaming, or making sudden loud noises around animals. Please respect all animals, including those who may not have a human companion. Kindness and compassion are not selective.",
+      "Children must remain under adult supervision throughout the event. Please do not approach, touch, feed, or interact with any pet without the consent of their paw parent. Even with permission, respect the pet's body language and never force an interaction. Do not chase, crowd, surround, pick up, or disturb pets. Allow them their personal space. Please do not feed pets any food from the stalls or your own belongings. Their dietary needs may be different. Please avoid shouting, screaming, or making sudden loud noises around pets. Please respect every paw at the festival, including those who may not have a paw parent with them. Kindness and compassion are not selective.",
   },
   {
     title: "Sustainable, eco-friendly conduct",
@@ -981,9 +981,9 @@ const EVENT_TERMS = [
   {
     title: "Photography & social media",
     summary:
-      "Photography is welcome. Ask before close-ups of people or their animals, and avoid flash.",
+      "Photography is welcome. Ask before close-ups of people or their pets, and avoid flash.",
     detail:
-      "Photography is welcome, but please seek permission before photographing people or their animals up close. Avoid flash photography. Official organisers and authorised partners may capture stills and footage for reporting, marketing, and community outreach, including social media. If you prefer not to appear in close-up promotional material, inform a team member on site where reasonably possible.",
+      "Photography is welcome, but please seek permission before photographing people or their pets up close. Avoid flash photography. Official organisers and authorised partners may capture stills and footage for reporting, marketing, and community outreach, including social media. If you prefer not to appear in close-up promotional material, inform a team member on site where reasonably possible.",
   },
   {
     title: "Personal belongings",
@@ -997,42 +997,42 @@ const EVENT_TERMS = [
     summary:
       "Smoking, intoxicants, weapons, and disruptive behaviour are prohibited and can lead to removal without refund.",
     detail:
-      "Smoking, consumption of intoxicants, and any form of inappropriate or disruptive behaviour will not be tolerated. Weapons, firecrackers, explosives, sharp objects, and other hazardous materials are strictly prohibited. Please cooperate with the event team, volunteers, and security personnel at all times. Please report any safety concerns, animal distress, accidents, or incidents to the nearest volunteer or event team member. The PAWSE organising team reserves the right to restrict entry or request any visitor or animal to leave if their presence or behaviour compromises the safety, comfort, or well-being of others. The event team may suspend or revoke entry immediately, without refund. Serious incidents may be reported to the authorities.",
+      "Smoking, consumption of intoxicants, and any form of inappropriate or disruptive behaviour will not be tolerated. Weapons, firecrackers, explosives, sharp objects, and other hazardous materials are strictly prohibited. Please cooperate with the event team, volunteers, and security personnel at all times. Please report any safety concerns, pet distress, accidents, or incidents to the nearest volunteer or event team member. The PAWSE organising team reserves the right to restrict entry or request any visitor or pet to leave if their presence or behaviour compromises the safety, comfort, or well-being of others. The event team may suspend or revoke entry immediately, without refund. Serious incidents may be reported to the authorities.",
   },
   {
     title: "Incidents, injury & liability",
     summary:
       "Visitors attend at their own caution. The organisers are not liable for bites, scratches, injuries, or conflicts.",
     detail:
-      "In the event of any unforeseen incident involving animals or visitors, including bites, scratches, injuries, or conflicts between animals or between animals and humans, the organisers, PAWSE team, volunteers, and event partners shall not be held responsible or liable for any resulting injury, loss, or damage. All visitors are expected to exercise caution, respect boundaries, and follow the event guidelines at all times.",
+      "In the event of any unforeseen incident involving pets or visitors, including bites, scratches, injuries, or conflicts between pets or between pets and people, the organisers, PAWSE team, volunteers, and event partners shall not be held responsible or liable for any resulting injury, loss, or damage. All visitors are expected to exercise caution, respect boundaries, and follow the event guidelines at all times.",
   },
   {
     title: "Adoption camp",
     summary:
-      "Meet animals at the adoption camp only with the rescue team's permission. Adoption is a lifelong commitment.",
+      "Meet the paws at the adoption camp only with the rescue team's or volunteers' permission. Adoption is a lifelong commitment.",
     detail:
-      "Interact with animals at the adoption camp only with the guidance and permission of the concerned rescue team or volunteers. Adoption is a lifelong commitment, so please take time to understand the responsibility involved.",
+      "Interact with the paws at the adoption camp only with the guidance and permission of the rescue team or volunteers. Adoption is a lifelong commitment, so please take time to understand the responsibility involved.",
   },
   {
     title: "Health camps",
     summary:
-      "Follow the veterinary team. Medical procedures need the consent of the animal's parent or authorised caregiver.",
+      "Follow the veterinary team. Medical procedures need the consent of the paw parent or authorised caregiver.",
     detail:
-      "Please follow the instructions of the veterinary team during health check-ups and vaccination activities. All medical procedures must be undertaken with the consent of the animal's parent or authorised caregiver, wherever applicable.",
+      "Please follow the instructions of the veterinary team during health check-ups and vaccination activities. All medical procedures must be undertaken with the consent of the paw parent or authorised caregiver, wherever applicable.",
   },
   {
-    title: "Lost, injured animals & emergencies",
+    title: "Lost, injured pets & emergencies",
     summary:
-      "Tell a volunteer immediately if an animal is lost or injured. Do not handle an unfamiliar, distressed animal alone.",
+      "Tell a volunteer immediately if a pet is lost or injured. Do not handle an unfamiliar, distressed pet alone.",
     detail:
-      "If an animal goes missing, gets injured, or needs immediate assistance, please inform the nearest event volunteer or the designated animal assistance team immediately. Do not attempt to handle an unfamiliar or distressed animal without guidance. Veterinary assistance and first-aid support will be available at designated locations. Please familiarise yourself with the event's assistance points.",
+      "If a pet goes missing, gets injured, or needs immediate assistance, please inform the nearest event volunteer or the designated pet assistance team immediately. Do not attempt to handle an unfamiliar or distressed pet without guidance. Veterinary assistance and first-aid support will be available at designated locations. Please familiarise yourself with the event's assistance points.",
   },
   {
     title: "A shared space",
     summary:
-      "PAWSE is for people, animals, and the planet. This is their space as much as it is ours.",
+      "PAWSE is for people, paws, and the planet. This is their space as much as it is ours.",
     detail:
-      "PAWSE is a space for people, animals, and the planet to come together. We want everyone to feel safe, respected, and comfortable. PAWSE is not just a celebration of animals. It is a celebration of coexistence. Let's be mindful of the fact that this is their space as much as it is ours. Let us give every animal the freedom to feel safe, every human the opportunity to connect, and our planet the respect it deserves. Be kind. Be responsible. Be an animal with humanity.",
+      "PAWSE is a space for people, paws, and the planet to come together. We want everyone to feel safe, respected, and comfortable. PAWSE is not just a celebration of pets. It is a celebration of coexistence. Let's be mindful of the fact that this is their space as much as it is ours. Let us give every pet the freedom to feel safe, every human the opportunity to connect, and our planet the respect it deserves. Be kind. Be responsible. Be with humanity.",
   },
 ];
 
